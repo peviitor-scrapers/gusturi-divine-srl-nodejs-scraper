@@ -10,8 +10,8 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.313, PARTER. BIROUL NR. 1 |
 | Website |  |
 | Careers |  |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-09T19:31:31.579Z_
+_Generated: 2026-12-10T21:29:57.270Z_
