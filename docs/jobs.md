@@ -10,8 +10,8 @@
 | Location | UNIRII, 313, Bucureşti Sectorul 3, Bucureşti |
 | Website |  |
 | Careers |  |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-22T13:03:26.978Z_
+_Generated: 2026-12-23T12:47:27.332Z_
