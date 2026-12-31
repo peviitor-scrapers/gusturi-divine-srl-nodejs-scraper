@@ -7,11 +7,11 @@
 | CIF | 47473595 |
 | Brand | gusturi-divine |
 | Status | activ |
-| Location | UNIRII, 313, Bucureşti Sectorul 3, Bucureşti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 3, SPL UNIRII, NR.313, PARTER. BIROUL NR. 1 |
 | Website |  |
 | Careers |  |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-30T13:16:44.712Z_
+_Generated: 2026-12-31T13:34:24.271Z_
